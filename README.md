@@ -5,5 +5,7 @@ This is the code repository for Learn to Code with Rust, published by Packt. It 
 
 ```bash
 cd Exercise
-cargo run --bin s16_hashset1
+cargo run --bin ep267_hashset
 ```
+
+To run another exercise, use its file name from `Exercise/src/bin` without `.rs`.
