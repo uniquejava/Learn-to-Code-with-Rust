@@ -1,4 +1,9 @@
+use crate::closures::test_closures;
+use crate::mymatch::{test_match_array, test_match_int, test_match_string};
+
 pub mod helpers;
+pub mod closures;
+pub mod mymatch;
 
 fn main() {
     let full_name = helpers::namehelpers::get_full_name("Andrew", "Yin");
@@ -6,9 +11,15 @@ fn main() {
     // test_if();
     // test_while();
     // test_loop();
-    test_for();
+    // test_for();
+    // test_closures();
+    // test_match_int();
+    // test_match_string();
+    test_match_array();
 }
 
+
+#[allow(dead_code)]
 fn test_for() {
     let ages = [14, 18, 25, 31, 43];
     let age_to_drive = 16;
